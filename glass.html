@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite | Battle Royale Experience</title>
+    <meta name="description" content="Experience Fortnite. Drop in, squad up, and battle for a Victory Royale.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/7/7c/Fortnite_F_lettermark_logo.png">
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+</head>
+<body>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand me-4" href="#">FORTNITE</a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list fs-1 text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-lg-3 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="#">News</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="#pricing">Battle Pass</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="#gallery">Item Shop</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="#">Competitive</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="#">Creative</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <a href="#" class="btn-fn-secondary d-none d-lg-inline-block"><span><i class="bi bi-person"></i></span></a>
+                    <a href="#" class="btn-fn-primary"><span>Download</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══ HERO CAROUSEL ═══ -->
+    <section class="hero-section">
+        <div class="carousel-container">
+            <div class="carousel-viewport">
+                <div class="carousel-track" id="track">
+                    <div class="slide active">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cmlqvj56t244b07n1h4nnsps7" alt="Fortnite Season OG">
+                        <div class="caption-container">
+                            <span class="badge-line">✦ Chapter 5 Season 2</span>
+                            <h2>UNLEASHED<br>POWER</h2>
+                            <p>Dive into the fray with legendary heroes. The island is volatile, gear up and survive.</p>
+                            <div class="d-flex gap-3 mt-4">
+                                <a href="#" class="btn-fn-primary"><span>Play Free Now</span></a>
+                                <a href="#pricing" class="btn-fn-secondary d-none d-sm-inline-block"><span>Watch Trailer</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cml1a9xvs1wgi07oitkngl22t" alt="Victory Royale">
+                        <div class="caption-container">
+                            <span class="badge-line">✦ Premium Drops</span>
+                            <h2>VICTORY<br>ROYALE</h2>
+                            <p>Master the battlefield and claim your place among legends. Exclusive rewards await the squad.</p>
+                            <div class="mt-4">
+                                <a href="#gallery" class="btn-fn-secondary"><span>View Shop <i class="bi bi-arrow-right ms-1"></i></span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cmi7o5x1h0ey30doiljs26qf6" alt="The Vault">
+                        <div class="caption-container">
+                            <span class="badge-line">✦ Ultimate Rewards</span>
+                            <h2>The Vault</h2>
+                            <p>Unlock the most exclusive skins and V-Buck rewards in the history of Fortnite.</p>
+                            <div class="mt-4">
+                                <a href="#contact" class="btn-fn-primary"><span>Enter the Vault</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-nav-btn prev" id="prevBtn">‹</button>
+            <button class="carousel-nav-btn next" id="nextBtn">›</button>
+            <div class="carousel-dots" id="dotsContainer">
+                <button class="carousel-dot active" data-index="0"></button>
+                <button class="carousel-dot" data-index="1"></button>
+                <button class="carousel-dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ DISCOVERY SECTION ═══ -->
+    <section id="discovery" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Discover <span class="highlight-text">Experiences</span></h2>
+                <p class="section-subtitle mx-auto">One game, infinite possibilities. Explore new worlds today.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 reveal reveal-delay-1">
+                    <div class="gallery-item" style="height: 400px;">
+                        <img src="https://images.unsplash.com/photo-1585366119957-e9730b6d0f60?auto=format&fit=crop&q=80&w=800" class="w-100 h-100 object-fit-cover" alt="LEGO Fortnite">
+                        <div class="gallery-label">
+                            <div class="mb-1">LEGO FORTNITE</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-2">
+                    <div class="gallery-item" style="height: 400px;">
+                        <img src="https://cdn2.unrealengine.com/cdn-uploader-rr_gameplay_screenshot_pov2_-lg-1920x1080-ead95a8e.jpg" class="w-100 h-100 object-fit-cover" alt="Rocket Racing">
+                        <div class="gallery-label">
+                            <div class="mb-1">ROCKET RACING</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-3">
+                    <div class="gallery-item" style="height: 400px;">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmid6mkoehytp07oi5y8252c9" class="w-100 h-100 object-fit-cover" alt="Fortnite Festival">
+                        <div class="gallery-label">
+                            <div class="mb-1">FORTNITE FESTIVAL</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 3D SHOWCASE ═══ -->
+    <section id="showcase3d" class="py-5 bg-dark">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Fortnite <span class="highlight-text">Economy</span></h2>
+                <p class="section-subtitle mx-auto">Interactive 3D V-Buck inspection.</p>
+            </div>
+            <div class="fn-card p-0" style="height: 500px; border-color: var(--fn-blue);">
+                <div id="threejs-container" style="width: 100%; height: 100%; position: absolute; z-index: 1;"></div>
+                <div class="position-absolute bottom-0 start-0 p-4 w-100" style="background: rgba(0,0,0,0.8); z-index: 2; border-top: 3px solid var(--fn-blue);">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="text-white fn-heading fs-4"><i class="bi bi-gem me-2"></i>V-Buck | In-Game Currency</span>
+                        <div class="badge-rarity badge-epic m-0"><span>Epic Rarity</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ LATEST NEWS SECTION ═══ -->
+    <section id="news" class="py-5 mt-4">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-4 reveal">
+                <div>
+                    <h2 class="section-title mb-0">Latest <span class="highlight-text">News</span></h2>
+                    <p class="section-subtitle mt-2 ms-0">Stay updated with the latest from the island.</p>
+                </div>
+                <a href="#" class="btn-fn-secondary d-none d-md-inline-block"><span>View All News</span></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 reveal reveal-delay-1">
+                    <div class="fn-card h-100 rarity-epic">
+                        <img src="https://cdn2.unrealengine.com/tmnt-fg-1920x1080-e103d8b3e93e.jpg" class="fn-card-image" alt="News 1">
+                        <div class="fn-card-body">
+                            <div class="badge-rarity badge-epic"><span>BATTLE ROYALE</span></div>
+                            <h3 class="fn-heading text-white mb-2">The Orbit Crew Pack is Here</h3>
+                            <p class="text-secondary fw-bold">Level up your cosmic style with the new April Crew Pack rewards.</p>
+                            <a href="#" class="btn-fn-primary mt-3 w-100 text-center" style="font-size:1.2rem; padding: 0.3rem;"><span>Read More</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-2">
+                    <div class="fn-card h-100 rarity-rare">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=width:1024/quality=value:80/output=format:webp/cmi7o5x1h0ey30doiljs26qf6" class="fn-card-image" alt="News 2">
+                        <div class="fn-card-body">
+                            <div class="badge-rarity badge-rare"><span>COMPETITIVE</span></div>
+                            <h3 class="fn-heading text-white mb-2">FNCS Major 2 Kickoff</h3>
+                            <p class="text-secondary fw-bold">The path to the Global Championship starts this weekend. Tune in live!</p>
+                            <a href="#" class="btn-fn-secondary mt-3 w-100 text-center" style="font-size:1.2rem; padding: 0.3rem;"><span>Read More</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-3">
+                    <div class="fn-card h-100 rarity-uncommon">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800" class="fn-card-image" alt="News 3">
+                        <div class="fn-card-body">
+                            <div class="badge-rarity badge-uncommon"><span>CREATIVE</span></div>
+                            <h3 class="fn-heading text-white mb-2">Unreal Editor Updates</h3>
+                            <p class="text-secondary fw-bold">New features for creators to build even more immersive experiences.</p>
+                            <a href="#" class="btn-fn-secondary mt-3 w-100 text-center" style="font-size:1.2rem; padding: 0.3rem;"><span>Read More</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PRICING SECTION ═══ -->
+    <section id="pricing" class="py-5 mt-4 bg-dark">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Battle <span class="highlight-text">Pass</span></h2>
+                <p class="section-subtitle mx-auto">Master the Season with 100+ exclusive rewards.</p>
+            </div>
+            <div class="row g-4 justify-content-center align-items-center">
+                <!-- Standard -->
+                <div class="col-md-5 col-lg-4 reveal reveal-delay-1">
+                    <div class="pricing-card">
+                        <h3 class="fn-heading text-white">Battle Pass</h3>
+                        <div class="v-bucks">
+                            <div class="v-buck-icon">V</div> 950
+                        </div>
+                        <ul class="features">
+                            <li><i class="bi bi-check-lg me-2" style="color:var(--fn-blue)"></i>Unlock 100+ Rewards</li>
+                            <li><i class="bi bi-check-lg me-2" style="color:var(--fn-blue)"></i>Earn up to 1,500 V-Bucks</li>
+                            <li><i class="bi bi-check-lg me-2" style="color:var(--fn-blue)"></i>Standard XP Progression</li>
+                        </ul>
+                        <button class="btn-fn-secondary w-100 mt-4"><span>Buy Pass</span></button>
+                    </div>
+                </div>
+                <!-- Bundle -->
+                <div class="col-md-6 col-lg-5 reveal reveal-delay-2">
+                    <div class="pricing-card pricing-featured">
+                        <div class="badge-rarity badge-legendary mx-auto mb-3"><span>✦ BEST VALUE ✦</span></div>
+                        <h3 class="fn-heading text-white">Battle Bundle</h3>
+                        <div class="v-bucks">
+                            <div class="v-buck-icon">V</div> 2,800
+                        </div>
+                        <ul class="features">
+                            <li><i class="bi bi-star-fill me-2 text-warning"></i>Includes Battle Pass</li>
+                            <li><i class="bi bi-star-fill me-2 text-warning"></i>Instantly skip 25 Levels</li>
+                            <li><i class="bi bi-star-fill me-2 text-warning"></i>Exclusive Bundle Emblem</li>
+                        </ul>
+                        <button class="btn-fn-primary w-100 mt-4"><span>Upgrade Bundle</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ ALERTS, BADGES, BUTTONS ═══ -->
+    <section class="py-5 mt-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 reveal">
+                    <h3 class="section-title mb-4" style="font-size:2.5rem;">System <span class="highlight-text">Alerts</span></h3>
+                    <div class="d-flex flex-column gap-3">
+                        <div class="fn-alert alert-success">
+                            <i class="bi bi-check-circle-fill fs-2" style="color: var(--rarity-uncommon)"></i>
+                            <div>
+                                <h6 class="fn-heading text-white">SERVER ONLINE</h6>
+                                <div class="text-secondary small">Matchmaking is currently operational.</div>
+                            </div>
+                        </div>
+                        <div class="fn-alert alert-warning">
+                            <i class="bi bi-exclamation-triangle-fill fs-2" style="color: var(--rarity-legendary)"></i>
+                            <div>
+                                <h6 class="fn-heading text-white">EVENT SOON</h6>
+                                <div class="text-secondary small">Live event starting in 3 hours!</div>
+                            </div>
+                        </div>
+                        <div class="fn-alert alert-danger">
+                            <i class="bi bi-shield-exclamation fs-2" style="color: #ff3333)"></i>
+                            <div>
+                                <h6 class="fn-heading text-white">MAINTENANCE</h6>
+                                <div class="text-secondary small">Servers will go down tonight for v29.10.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal reveal-delay-2">
+                    <h3 class="section-title mb-4" style="font-size:2.5rem;">Badges & <span class="highlight-text">Buttons</span></h3>
+                    <div class="d-flex flex-wrap gap-2 text-center mb-4">
+                        <div class="badge-rarity badge-uncommon"><span>Uncommon</span></div>
+                        <div class="badge-rarity badge-rare"><span>Rare</span></div>
+                        <div class="badge-rarity badge-epic"><span>Epic</span></div>
+                        <div class="badge-rarity badge-legendary"><span>Legendary</span></div>
+                        <div class="badge-rarity badge-mythic"><span>Mythic</span></div>
+                    </div>
+                    <div class="d-flex flex-wrap gap-3 mb-5 mt-4 p-3 bg-dark" style="border: 3px solid #000;">
+                        <button class="btn-fn-primary"><span>Deploy</span></button>
+                        <button class="btn-fn-secondary"><span>Cancel</span></button>
+                    </div>
+                    
+                    <div class="fn-card fn-card-body rarity-legendary">
+                        <h4 class="fn-heading text-white mb-3">Player Stats</h4>
+                        <div class="d-flex gap-4">
+                            <div>
+                                <span class="d-block fn-heading text-white" style="font-size: 2rem;">245</span>
+                                <small class="text-secondary fw-bold text-uppercase">Wins</small>
+                            </div>
+                            <div>
+                                <span class="d-block fn-heading text-white" style="font-size: 2rem;">12.4</span>
+                                <small class="text-secondary fw-bold text-uppercase">K/D</small>
+                            </div>
+                            <div>
+                                <span class="d-block fn-heading" style="color: var(--fn-yellow); font-size: 2rem;">100</span>
+                                <small class="text-secondary fw-bold text-uppercase">Level</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ GALLERY ═══ -->
+    <section id="gallery" class="py-5 mt-4 bg-dark">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Item Shop <span class="highlight-text">Exclusives</span></h2>
+                <p class="section-subtitle mx-auto">Limited time offers. Grab these iconic outfits before they rotate out.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-1">
+                    <div class="gallery-item">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cmkpj0rs230ql07oa6cp68j7v" alt="Renegade Raider Skin">
+                        <div class="gallery-label">Renegade Raider</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-2">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/cdn-uploader-FNJN_39-10_Tabasco_DiscoverTile_Opt2_-1920x1080-4ba6a09c.jpg" alt="Midas Skin">
+                        <div class="gallery-label">Midas</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-3">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/en-fnsp-03-playlisttile-jamstage-1920x1080-1920x1080-8cded53c58b7.jpg" alt="Galaxy Aesthetic">
+                        <div class="gallery-label">Galaxy Skin</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/cdn-uploader-FNECO_38-00_BlitzRoyale_Evergreen_KA_DiscoverPlaylistTile_-1920x1080-f83abb51.jpg" alt="Zero Point">
+                        <div class="gallery-label">Zero Point</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-1">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/partyroyalelogo-1920-1920x1080-199a4b893ba3.jpg" alt="Skull Trooper">
+                        <div class="gallery-label">Skull Trooper</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-2">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/cdn-uploader-EN_FN_OG_39-00_C1S7_IceKing_HeavyIce_C_DiscoverTile_-1920x1080-9e45ee71.jpg" alt="Chrome Effect">
+                        <div class="gallery-label">Chrome Variant</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-3">
+                    <div class="gallery-item">
+                        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmk2pewrj0ae507ogrjhx46mm" alt="Ice King">
+                        <div class="gallery-label">Ice King</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 reveal">
+                    <div class="gallery-item">
+                        <img src="https://cdn2.unrealengine.com/cdn-uploader-FNFERAL_37-10_TakeTheThrone_RANKED_NoCopy_DiscoverPlaylistTile_-1920x1080-1cf1f1fe.jpg" alt="Rift Magic">
+                        <div class="gallery-label">Dimension Rift</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT FORM ═══ -->
+    <section id="contact" class="py-5 mt-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="fn-card p-5 rarity-mythic">
+                        <div class="text-center mb-5">
+                            <h2 class="section-title">Get in <span class="highlight-text">Touch</span></h2>
+                            <p class="section-subtitle mx-auto">Need backup? Contact player support here.</p>
+                        </div>
+                        <form id="contactForm" class="needs-validation" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Epic Games Display Name</label>
+                                    <input type="text" class="form-control" placeholder="Ninja" required>
+                                    <div class="invalid-feedback" style="font-weight:700;">Please enter your name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" placeholder="ninja@example.com" required>
+                                    <div class="invalid-feedback" style="font-weight:700;">Please enter a valid email.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Issue Category</label>
+                                    <select class="form-select" required>
+                                        <option value="" selected disabled>Select an inquiry type...</option>
+                                        <option value="1">Account & Security</option>
+                                        <option value="2">Billing Support</option>
+                                        <option value="3">Bug Report</option>
+                                    </select>
+                                    <div class="invalid-feedback" style="font-weight:700;">Please select a subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="4" placeholder="Describe your issue..." required></textarea>
+                                    <div class="invalid-feedback" style="font-weight:700;">Please write a message.</div>
+                                </div>
+                                <div class="col-12 mt-5">
+                                    <button class="btn-fn-primary w-100 py-3" type="submit" style="font-size: 2rem;">
+                                        <span><i class="bi bi-send-fill me-2"></i> Submit Request</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="container pb-5">
+            <div class="row g-4 mb-5">
+                <div class="col-6 col-lg-3 text-center text-lg-start">
+                    <h6 class="fn-heading mb-4">Epic Games</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a href="#">Fortnite</a></li>
+                        <li><a href="#">Rocket League</a></li>
+                        <li><a href="#">Fall Guys</a></li>
+                        <li><a href="#">Unreal Engine</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 text-center text-lg-start">
+                    <h6 class="fn-heading mb-4">Resources</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a href="#">Creator Portal</a></li>
+                        <li><a href="#">Community Rules</a></li>
+                        <li><a href="#">Store Returns</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-6 text-center text-lg-end mt-5 mt-lg-0">
+                    <div class="d-flex gap-4 justify-content-center justify-content-lg-end mb-4">
+                        <a href="#" class="fs-2"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="fs-2"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-2"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="fs-2"><i class="bi bi-twitch"></i></a>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg" alt="Epic Games" width="50" class="opacity-50">
+                </div>
+            </div>
+            <div class="pt-4 mt-5" style="border-top: 2px solid #222;">
+                <div class="row align-items-center text-center text-lg-start">
+                    <div class="col-lg-8 mb-4 mb-lg-0">
+                        <p class="text-secondary small fw-bold mb-0 pe-lg-5">
+                            © 2026, Epic Games, Inc. Epic, Epic Games, the Epic Games logo, Fortnite, the Fortnite logo, Unreal, Unreal Engine 4 and UE4 are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. All rights reserved. 
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <ul class="list-inline mb-0 small fw-bold">
+                            <li class="list-inline-item"><a href="#">Terms of Service</a></li>
+                            <li class="list-inline-item ms-4"><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══ SCRIPTS ═══ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    (() => {
+        'use strict';
+
+        // ── Form Validation ──
+        document.querySelectorAll('.needs-validation').forEach(form => {
+            form.addEventListener('submit', e => {
+                if (!form.checkValidity()) { e.preventDefault(); e.stopPropagation(); }
+                form.classList.add('was-validated');
+            }, false);
+        });
+
+        // ── Navbar Scroll Effect ──
+        const navbar = document.getElementById('mainNavbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // ── Carousel ──
+        const track = document.getElementById('track');
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let current = 0;
+        let interval;
+
+        function goToSlide(i) {
+            slides[current].classList.remove('active');
+            dots[current].classList.remove('active');
+            current = i;
+            track.style.transform = `translateX(-${current * 100}%)`;
+            slides[current].classList.add('active');
+            dots[current].classList.add('active');
+        }
+
+        function nextSlide() { goToSlide((current + 1) % slides.length); }
+        function prevSlide() { goToSlide((current - 1 + slides.length) % slides.length); }
+
+        document.getElementById('nextBtn').addEventListener('click', () => { nextSlide(); resetAutoplay(); });
+        document.getElementById('prevBtn').addEventListener('click', () => { prevSlide(); resetAutoplay(); });
+        dots.forEach((dot, i) => dot.addEventListener('click', () => { goToSlide(i); resetAutoplay(); }));
+
+        function resetAutoplay() { clearInterval(interval); interval = setInterval(nextSlide, 5000); }
+        resetAutoplay();
+
+        const carouselEl = document.querySelector('.carousel-container');
+        carouselEl.addEventListener('mouseenter', () => clearInterval(interval));
+        carouselEl.addEventListener('mouseleave', resetAutoplay);
+
+        // ── Scroll Reveal ──
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // ── Three.js V-Buck Showcase ──
+        const initThreeJS = () => {
+            const container = document.getElementById('threejs-container');
+            if (!container) return;
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(50, container.clientWidth / container.clientHeight, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            // tone mapping for metallic look
+            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            renderer.toneMappingExposure = 1.2;
+            container.appendChild(renderer.domElement);
+
+            // Responsive
+            window.addEventListener('resize', () => {
+                camera.aspect = container.clientWidth / container.clientHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(container.clientWidth, container.clientHeight);
+            });
+
+            // Lighting
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+            scene.add(ambientLight);
+            
+            const dirLight = new THREE.DirectionalLight(0xffffff, 2.5);
+            dirLight.position.set(5, 5, 5);
+            scene.add(dirLight);
+
+            const blueLight = new THREE.PointLight(0x0078FF, 5, 50);
+            blueLight.position.set(-5, 5, 5);
+            scene.add(blueLight);
+            
+            const purpleLight = new THREE.PointLight(0xb533f6, 3, 50);
+            purpleLight.position.set(5, -5, 5);
+            scene.add(purpleLight);
+
+            // Create V-Buck Coin Group
+            const coinGroup = new THREE.Group();
+            
+            // Material for coin (metallic)
+            const silverMat = new THREE.MeshStandardMaterial({
+                color: 0xe0e0e0,
+                metalness: 1.0,
+                roughness: 0.2,
+            });
+            
+            const blueMat = new THREE.MeshStandardMaterial({
+                color: 0x0078FF,
+                metalness: 0.8,
+                roughness: 0.3,
+                emissive: 0x002050
+            });
+
+            // The main cylinder body
+            const bodyGeo = new THREE.CylinderGeometry(2.5, 2.5, 0.4, 64);
+            // rotate to face front
+            bodyGeo.rotateX(Math.PI / 2);
+            const body = new THREE.Mesh(bodyGeo, silverMat);
+            coinGroup.add(body);
+
+            // Inner blue circle
+            const innerGeo = new THREE.CylinderGeometry(2.1, 2.1, 0.42, 64);
+            innerGeo.rotateX(Math.PI / 2);
+            const inner = new THREE.Mesh(innerGeo, blueMat);
+            coinGroup.add(inner);
+            
+            // Central V letter using primitive shapes (simple representation)
+            const vMat = new THREE.MeshStandardMaterial({
+                color: 0xffffff,
+                metalness: 1.0,
+                roughness: 0.1
+            });
+            
+            // Left stroke of V
+            const vLeftGeo = new THREE.BoxGeometry(0.5, 2.5, 0.5);
+            vLeftGeo.translate(0, -1.25, 0); // move pivot to top
+            const vLeft = new THREE.Mesh(vLeftGeo, vMat);
+            vLeft.position.set(-0.7, 1.0, 0);
+            vLeft.rotation.z = -0.4;
+            
+            // Right stroke of V
+            const vRightGeo = new THREE.BoxGeometry(0.5, 2.5, 0.5);
+            vRightGeo.translate(0, -1.25, 0); // move pivot to top
+            const vRight = new THREE.Mesh(vRightGeo, vMat);
+            vRight.position.set(0.7, 1.0, 0);
+            vRight.rotation.z = 0.4;
+            
+            const vGroup = new THREE.Group();
+            vGroup.add(vLeft);
+            vGroup.add(vRight);
+            vGroup.position.z = 0; // centered in coin
+            
+            coinGroup.add(vGroup);
+            
+            // Add second V on back
+            const vGroupBack = vGroup.clone();
+            vGroupBack.rotation.y = Math.PI;
+            coinGroup.add(vGroupBack);
+
+            scene.add(coinGroup);
+
+            camera.position.z = 8;
+            camera.position.y = 1;
+
+            // Mouse Interaction
+            let targetRotationX = 0;
+            let targetRotationY = 0;
+            const cardElement = document.getElementById('threejs-container');
+            
+            cardElement.addEventListener('mousemove', (e) => {
+                const rect = cardElement.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                
+                targetRotationY = x * 0.005;
+                targetRotationX = y * 0.005;
+            });
+            
+            cardElement.addEventListener('mouseleave', () => {
+                targetRotationX = 0;
+                targetRotationY = 0;
+            });
+
+            // Base rotation speed
+            let baseRotation = 0;
+
+            const animate3D = () => {
+                requestAnimationFrame(animate3D);
+                
+                // Spin slowly around Y axis forever
+                baseRotation += 0.01;
+                
+                // Add mouse influence
+                coinGroup.rotation.y = baseRotation + targetRotationY;
+                coinGroup.rotation.x += (targetRotationX - coinGroup.rotation.x) * 0.1;
+                
+                renderer.render(scene, camera);
+            };
+            animate3D();
+        };
+
+        // Initialize Three.js when in view
+        const showcase = document.getElementById('threejs-container');
+        const showcaseObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                initThreeJS();
+                showcaseObserver.unobserve(showcase);
+            }
+        });
+        if (showcase) showcaseObserver.observe(showcase);
+
+    })();
+    </script>
+</body>
+</html>
